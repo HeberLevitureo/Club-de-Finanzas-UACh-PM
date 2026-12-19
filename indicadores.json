@@ -1,0 +1,110 @@
+{
+  "actualizado": "2026-12-19T01:09:43.675Z",
+  "items": [
+    {
+      "id": "dolar",
+      "nombre": "Dólar",
+      "decimales": 2,
+      "prefijo": "$ ",
+      "valor": 1009.05,
+      "fecha": "2026-12-18T22:10:02.000Z",
+      "fuente": "Yahoo Finance"
+    },
+    {
+      "id": "euro",
+      "nombre": "Euro",
+      "decimales": 2,
+      "prefijo": "$ ",
+      "valor": 1076.66,
+      "fecha": "2026-12-18T22:25:45.000Z",
+      "fuente": "Yahoo Finance"
+    },
+    {
+      "id": "ipsa",
+      "nombre": "MSCI IPSA",
+      "decimales": 2,
+      "valor": 10470.25,
+      "fecha": "2026-12-18T18:59:06.000Z",
+      "variacion": -1.59,
+      "fuente": "Yahoo Finance"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "decimales": 2,
+      "valor": 7301.33,
+      "fecha": "2026-12-18T21:40:32.000Z",
+      "variacion": 1.46,
+      "fuente": "Yahoo Finance"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq",
+      "decimales": 2,
+      "valor": 24888.18,
+      "fecha": "2026-12-18T22:15:59.000Z",
+      "variacion": 1.92,
+      "fuente": "Yahoo Finance"
+    },
+    {
+      "id": "dow",
+      "nombre": "Dow Jones",
+      "decimales": 2,
+      "valor": 49574.63,
+      "fecha": "2026-12-18T21:40:41.000Z",
+      "variacion": 1.23,
+      "fuente": "Yahoo Finance"
+    },
+    {
+      "id": "cobre",
+      "nombre": "Cobre",
+      "decimales": 2,
+      "prefijo": "US$ ",
+      "sufijo": "/lb",
+      "valor": 5.466,
+      "fecha": "2026-12-18T21:59:45.000Z",
+      "variacion": 1.01,
+      "fuente": "Yahoo Finance"
+    },
+    {
+      "id": "wti",
+      "nombre": "Petróleo WTI",
+      "decimales": 2,
+      "prefijo": "US$ ",
+      "valor": 81.05,
+      "fecha": "2026-12-18T21:59:53.000Z",
+      "variacion": -0.56,
+      "fuente": "Yahoo Finance"
+    },
+    {
+      "id": "brent",
+      "nombre": "Brent",
+      "decimales": 2,
+      "prefijo": "US$ ",
+      "valor": 88.23,
+      "fecha": "2026-12-18T21:59:30.000Z",
+      "variacion": -1.59,
+      "fuente": "Yahoo Finance"
+    },
+    {
+      "id": "oro",
+      "nombre": "Oro",
+      "decimales": 2,
+      "prefijo": "US$ ",
+      "valor": 3675.1,
+      "fecha": "2026-12-18T21:59:56.000Z",
+      "variacion": -1.59,
+      "fuente": "Yahoo Finance"
+    },
+    {
+      "id": "bitcoin",
+      "nombre": "Bitcoin",
+      "decimales": 0,
+      "prefijo": "US$ ",
+      "valor": 46334.4,
+      "fecha": "2026-12-19T01:09:41.000Z",
+      "variacion": 3.49,
+      "fuente": "Yahoo Finance"
+    }
+  ]
+}
